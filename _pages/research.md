@@ -11,7 +11,16 @@ author_profile: true
 *Advisor: [Prof. Ryan Cosner](https://www.rkcosner.com/)*
 
 - Designing learned Control Barrier Function (CBF) approaches that navigate the safety-performance tradeoff, adaptively modulating nominal controllers to remain robust under disturbances and distribution shift.
+- Training a policy with reinforcement learning that [tunes a robot's safety filter](/portfolio/cbf-auto-tuning/) while it moves, on a simulated Unitree Go2.
 - Architected and trained policy distillation pipelines to produce adaptive safety parameters that adjust online to operating conditions, bridging data-driven adaptability with formal control-theoretic guarantees.
+
+## Nemitz Robotics Group, Tufts University
+
+*3D-printed and soft robots · Summer 2026*<br>
+*Advisor: [Prof. Markus Nemitz](https://sites.tufts.edu/nemitz)*
+
+- Built a [multi-material pellet feeder](/portfolio/pellet-feeder/) for a 3D printer, from the material bottles to the printer's intake.
+- Wrote the dosing software, which measures material to within 1 g, and simulated the pellet flow to find where it could jam.
 
 ## MULIP Lab, Tufts University
 

@@ -18,3 +18,27 @@
   .project-thumb,
   .featured-project .project-video { flex: none; width: 100%; max-width: 340px; }
 }
+
+/* Facts box on project pages, tags, earlier work and the skills list. */
+.project-title { margin: 0 0 0.2em; font-size: 1.1em; line-height: 1.3; }
+.project-meta { margin: 0 0 0.45em; font-size: 0.8em; opacity: 0.75; }
+.project-excerpt { margin: 0 0 0.6em; font-size: 0.9em; }
+.project-tags { display: flex; flex-wrap: wrap; gap: 0.4em; margin: 0; }
+.project-tags > span { padding: 0.15em 0.6em; border: 1px solid rgba(128, 128, 128, 0.45); border-radius: 999px; font-size: 0.72rem; line-height: 1.5; white-space: nowrap; }
+.project-facts { margin: 0 0 1.5em; padding: 0.9em 1.1em; border: 1px solid rgba(128, 128, 128, 0.3); border-radius: 6px; }
+.project-facts p { display: flex; gap: 1em; margin: 0 0 0.5em; font-size: 0.85em; }
+.project-facts p:last-child { margin-bottom: 0; }
+.project-facts strong { flex: 0 0 5.5em; }
+.earlier-work { padding-left: 1.2em; font-size: 0.9em; }
+.earlier-work li { margin-bottom: 0.8em; }
+.earlier-work .project-meta { margin-left: 0.4em; }
+.skills { display: grid; grid-template-columns: 11em 1fr; gap: 0.7em 1.2em; margin: 0 0 1.5em; font-size: 0.92em; }
+.skills dt { margin: 0; font-weight: 700; }
+.skills dd { margin: 0; font-size: 1em; }
+.figure-small { display: block; width: 100%; max-width: 380px; height: auto; border-radius: 6px; }
+@media (max-width: 600px) {
+  .project-facts p { flex-direction: column; gap: 0.15em; }
+  .project-facts strong { flex: none; }
+  .skills { grid-template-columns: 1fr; gap: 0.15em; }
+  .skills dd { margin-bottom: 0.8em; }
+}

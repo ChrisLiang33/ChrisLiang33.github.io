@@ -1,13 +1,23 @@
 ---
-title: "Augmented-Reality Maze for Sphero BOLT Navigation with Reachy Mini"
-excerpt: "A maze that exists only on video, and a 12-person study of how a robot should warn you about walls you can't touch. Ten of 12 chose vibration over sound or no warning."
+title: Augmented-Reality Maze for Sphero BOLT Navigation with Reachy Mini
+excerpt: A maze that exists only on video, and a 12-person study of how a robot should warn you about walls you can't touch. Ten of 12 chose vibration over sound or no warning.
 collection: portfolio
-category: "Robotics"
-order: 3
-thumb: "portfolio/sphero-maze.jpg"
+category: Robotics
+order: 5
+thumb: portfolio/sphero-maze.jpg
+field: Human-robot interaction
+when: Fall 2026
+where: 'CS 133: Human Robot Interaction, Tufts University'
+team: Darien Parris and Julia Morville
+tech:
+- Augmented reality
+- OpenCV
+- Collision avoidance
+- Haptics
+- Bluetooth
+- Python
+- User study
 ---
-
-*CS 133: Human Robot Interaction, Tufts University. December 2026.*
 
 ![The view participants saw: a green maze drawn over live video of the floor, with the Sphero inside it](/images/sphero-maze/maze-overlay.jpg)
 *What participants saw: the Reachy Mini's camera view with the maze drawn in green. The Sphero is circled in blue.*
@@ -40,5 +50,3 @@ So the vibration felt better, but it did not make people drive better.
 I connected the game controller and implemented the collision detection.
 
 [Read the paper (PDF)](/files/sphero-ar-maze-hri.pdf) · [Code on GitHub](https://github.com/dp0920/HRI-Study)
-
-*With Darien Parris and Julia Morville.*

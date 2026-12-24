@@ -1,0 +1,6 @@
+<div class="project-facts">
+  {% if page.when %}<p><strong>When</strong><span>{{ page.when }}</span></p>{% endif %}
+  {% if page.where %}<p><strong>Where</strong><span>{{ page.where }}</span></p>{% endif %}
+  {% if page.team %}<p><strong>With</strong><span>{{ page.team }}</span></p>{% endif %}
+  {% if page.tech %}<p><strong>Built with</strong><span class="project-tags">{% for t in page.tech %}<span>{{ t }}</span>{% endfor %}</span></p>{% endif %}
+</div>
