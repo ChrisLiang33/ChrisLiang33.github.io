@@ -14,7 +14,7 @@ toc_sticky: true
 
 A 3D-printed bipedal robot built end-to-end: CAD, fabrication, electronics, and gait tuning. Jumbot-B walks at a best speed of **4 cm/sec** using manually-tuned periodic gaits derived from servo encoder data.
 
-![Jumbot-B photorealistic render](/images/jumbot/glamour.png)
+![Jumbot-B photorealistic render](/images/jumbot/hero.jpg)
 
 [**Walking video →**](https://drive.google.com/file/d/147QfC2F2BtMzXfndmTY_-xQ9kmrhRBI7/view?usp=sharing) · [**Modular leg-swap demo →**](https://drive.google.com/file/d/1TE6eSTr26y9xUJCiJ3cU-OD9qN5ihUt_/view?usp=sharing) · [**All build & test footage (Drive folder) →**](https://drive.google.com/drive/folders/1ROvHOyrOt20AlWEoPkbIN6lXl_CtkAe5?usp=sharing)
 

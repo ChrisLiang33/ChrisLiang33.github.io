@@ -7,7 +7,7 @@ author_profile: true
 
 ## SPARC Lab, Tufts University
 
-*Safe + Performant Autonomous Robotics and Control · Jan 2026 – Present*
+*Safe + Performant Autonomous Robotics and Control · Jan 2026 – Present*<br>
 *Advisor: [Prof. Ryan Cosner](https://www.rkcosner.com/)*
 
 - Designing learned Control Barrier Function (CBF) approaches that navigate the safety-performance tradeoff, adaptively modulating nominal controllers to remain robust under disturbances and distribution shift.
@@ -15,7 +15,7 @@ author_profile: true
 
 ## MULIP Lab, Tufts University
 
-*Multi-Modal Learning, Interaction, and Perception · Aug 2025 – Jan 2026*
+*Multi-Modal Learning, Interaction, and Perception · Aug 2025 – Jan 2026*<br>
 *Advisor: [Prof. Jivko Sinapov](https://www.eecs.tufts.edu/~jsinapov/)*
 
 - Built and executed multi-modal tactile data collection protocols on a UR5 manipulator across a range of tool-use actions, producing trial datasets for downstream reinforcement learning research.

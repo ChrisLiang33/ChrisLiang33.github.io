@@ -18,3 +18,8 @@ package-lock.json
 
 # Ignore folders related to IDEs
 .vscode/
+
+# Notes for coding assistants, kept on this computer only
+CLAUDE.md
+AGENTS.md
+.DS_Store

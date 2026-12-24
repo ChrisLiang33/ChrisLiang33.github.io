@@ -10,7 +10,11 @@ author_profile: true
 {% assign grouped = site.portfolio | group_by: "category" | sort: "name" | reverse %}
 {% for group in grouped %}
   <h2 id="{{ group.name | slugify }}">{{ group.name }}</h2>
-  {% for post in group.items %}
-    {% include archive-single.html %}
+  {% assign items = group.items | sort: "order" %}
+  {% for post in items %}
+    <div class="project-row">
+      {% if post.thumb %}<a class="project-thumb" href="{{ base_path }}{{ post.url }}" tabindex="-1" aria-hidden="true"><img src="{{ base_path }}/images/{{ post.thumb }}" alt="" width="480" height="360" loading="lazy"></a>{% endif %}
+      <div class="project-text">{% include archive-single.html %}</div>
+    </div>
   {% endfor %}
 {% endfor %}

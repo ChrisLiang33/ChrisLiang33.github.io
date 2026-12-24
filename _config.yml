@@ -12,7 +12,7 @@ site_theme               : "default" # Currently available options are "default"
 title                    : "Xianmai (Chris) Liang"
 title_separator          : "-"
 name                     : &name "Xianmai (Chris) Liang"
-description              : &description "Master's student in Computer Science at Tufts University researching safe and performant autonomous robotics."
+description              : &description "Master's student in Computer Science at Tufts University working on humanoids, whole-body control and robot safety."
 url                      : https://chrisliang33.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ChrisLiang33/ChrisLiang33.github.io"
@@ -25,7 +25,7 @@ author:
   avatar           : "profile.png"
   name             : "Xianmai (Chris) Liang"
   pronouns         : # example: "she/her"
-  bio              : "Robotics, learning, and control."
+  bio              : "Humanoids, whole-body control, and safe robot learning."
   location         : "Medford, MA"
   employer         : "Tufts University"
   uri              : # URL
@@ -162,6 +162,22 @@ include:
   - _pages
   - files
 exclude:
+  # project notes and template samples that should not be published
+  - AGENTS.md
+  - CLAUDE.md
+  - CONTRIBUTING.md
+  - markdown_generator
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - talkmap_out.ipynb
+  - files/bibtex1.bib
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -332,7 +348,7 @@ whitelist:
 #  - <base_path/my-awesome-category/index.html ~> path: /
 category_archive:
   type: liquid
-  path: /categories/
+  path: /portfolio/
 tag_archive:
   type: liquid
   path: /tags/
