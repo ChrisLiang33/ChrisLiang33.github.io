@@ -19,8 +19,7 @@ author_profile: true
 *3D-printed and soft robots · Summer 2026*<br>
 *Advisor: [Prof. Markus Nemitz](https://sites.tufts.edu/nemitz)*
 
-- Built a [multi-material pellet feeder](/portfolio/pellet-feeder/) for a 3D printer, from the material bottles to the printer's intake.
-- Wrote the dosing software, which measures material to within 1 g, and simulated the pellet flow to find where it could jam.
+- Worked on the material dispensing system for a pellet-fed 3D printer.
 
 ## MULIP Lab, Tufts University
 
