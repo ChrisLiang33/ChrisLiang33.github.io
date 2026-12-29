@@ -2,6 +2,7 @@
 title: Auto-Tuning Control Barrier Functions with Reinforcement Learning
 card: Auto-Tuning Control Barrier Functions
 status: Ongoing
+lab: sparc
 excerpt: A learned policy that decides, moment by moment, how cautious a robot's safety filter should be.
 collection: portfolio
 category: Robotics
@@ -10,12 +11,16 @@ thumb: portfolio/cbf-tuning.jpg
 field: Safe control
 when: Spring 2026 to present
 where: 'SPARC Lab, Tufts University. Started as my final project for CS 141: Probabilistic Robotics.'
-tech:
+skills:
 - Control barrier functions
 - Reinforcement learning
 - Domain randomization
+- Obstacle avoidance
+- Teacher-student distillation
 - Rapid motor adaptation
+tech:
 - Isaac Lab
+- PyTorch
 - Unitree Go2
 hero:
   video: cbf-tuning/weave.mp4

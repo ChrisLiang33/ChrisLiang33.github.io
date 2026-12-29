@@ -10,12 +10,16 @@ field: Manipulation
 when: Fall 2025
 where: 'CS 138: Reinforcement Learning, Tufts University'
 team: Xintong Yu and Tomas Maranga
-tech:
+skills:
 - Reinforcement learning
+- Contact-rich manipulation
+- Reward design
 - Force-based learning
-- Robot arm
+tech:
 - MuJoCo
+- robosuite
 - PyTorch
+- Franka Panda arm
 hero:
   side: true
   video: twist-rl/unscrew.mp4

@@ -2,6 +2,7 @@
 title: Towards a Safe Fall Reflex for Humanoid Control
 card: Safe Fall Reflex for Humanoids
 status: Teaser · more soon
+lab: sparc
 excerpt: Teaching a humanoid robot to catch itself when it falls.
 collection: portfolio
 category: Robotics
@@ -10,12 +11,15 @@ thumb: portfolio/fall-reflex.jpg
 field: Humanoids
 when: Fall 2026 to present
 where: SPARC Lab, Tufts University
-tech:
+skills:
 - Reinforcement learning
 - Whole-body control
 - Sim-to-real
+- Humanoid hardware
+tech:
 - Unitree G1
 - MuJoCo
+- PyTorch
 hero:
   side: true
   video: fall-reflex/dive.mp4

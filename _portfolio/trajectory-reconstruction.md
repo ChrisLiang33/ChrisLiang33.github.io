@@ -10,11 +10,15 @@ field: Probabilistic ML
 when: Spring 2026
 where: 'CS 145: Bayesian Deep Learning, Tufts University'
 team: Hyunsu Lee and Larry Qiu
-tech:
+skills:
 - Gaussian processes
-- Variational autoencoder
+- Variational autoencoders
 - Uncertainty estimation
+- Generative modeling
+- Teleoperation data
+tech:
 - PyTorch
+- NumPy
 - SO-101 robot arm
 hero:
   side: true

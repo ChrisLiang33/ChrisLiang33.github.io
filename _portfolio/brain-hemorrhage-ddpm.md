@@ -10,11 +10,14 @@ field: Generative AI
 when: Fall 2025
 where: 'CS 150: Generative AI, Tufts University, with Prof. Li-Ping Liu'
 team: Dennis Loevlie and Roger Brockett
-tech:
+skills:
 - Diffusion models
 - Anomaly detection
 - Medical imaging
+- Unsupervised learning
+tech:
 - PyTorch
+- U-Net
 hero:
   image: brain/example.jpg
   alt: A CT scan with a bleed, the model's rebuilt version, the largest errors, and the errors drawn on the scan

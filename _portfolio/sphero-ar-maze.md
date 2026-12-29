@@ -10,13 +10,17 @@ field: Human-robot interaction
 when: Fall 2026
 where: 'CS 133: Human Robot Interaction, Tufts University'
 team: Darien Parris and Julia Morville
-tech:
+skills:
 - User study
 - Haptic feedback
 - Teleoperation
+- Experiment design
 - Augmented reality
+tech:
 - Reachy Mini
 - Sphero BOLT
+- OpenCV
+- Python
 hero:
   side: true
   image: sphero-maze/driving.jpg

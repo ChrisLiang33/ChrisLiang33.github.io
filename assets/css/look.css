@@ -110,6 +110,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--global-link-col
 .pcard:hover .pcard__photo img { transform: scale(1.03); }
 .pcard__area { position: absolute; top: 0.8em; left: 0.8em; padding: 0.2em 0.8em; border-radius: 999px; background: rgba(13, 24, 36, 0.82); color: #ffffff; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.28); font-size: 0.74em; font-weight: 600; }
 .pcard__status { position: absolute; top: 0.8em; right: 0.8em; padding: 0.2em 0.8em; border-radius: 999px; background: #ffffff; color: #1b5e9c; font-size: 0.74em; font-weight: 700; }
+.lab-sticker { box-sizing: border-box; width: 8.4em; height: auto; padding: 0.5em 0.75em 0.4em; border-radius: 8px; background: #ffffff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28); transform: rotate(-4deg); }
+.pcard__photo .lab-sticker { position: absolute; right: 0.8em; bottom: 0.9em; width: 8.4em; height: auto; object-fit: contain; }
+.project-hero { position: relative; }
+.project-page .project-hero .lab-sticker { position: absolute; z-index: 1; top: 1em; right: 1em; width: 8.4em; margin: 0; border-radius: 8px; }
 .pcard__body { display: flex; flex: 1; flex-direction: column; padding: 0.8em 0.95em 0.95em; }
 .pcard__title { color: var(--look-heading); font-size: 0.96em; line-height: 1.35; }
 .pcard__when { margin-top: 0.15em; color: var(--global-text-color-light); font-size: 0.8em; }

@@ -4,10 +4,12 @@
   <p><strong>When</strong><span>{{ page.when }}{% if page.when contains "present" %}<span class="project-ongoing">Ongoing</span>{% endif %}</span></p>
   <p><strong>Where</strong><span>{{ page.where }}</span></p>
   {% if page.team %}<p><strong>With</strong><span>{{ page.team }}</span></p>{% endif %}
+  <p><strong>Skills</strong><span class="project-tags">{% for t in page.skills %}<span>{{ t }}</span>{% endfor %}</span></p>
   <p><strong>Built with</strong><span class="project-tags">{% for t in page.tech %}<span>{{ t }}</span>{% endfor %}</span></p>
 </div>
 <div class="project-top{% if page.hero.side %} project-top--side{% endif %}">
   <div class="project-hero">
+    {% if page.lab %}<img class="lab-sticker" src="{{ base_path }}/images/logos/{{ page.lab }}.svg" alt="SPARC Lab">{% endif %}
     {% if page.hero.video %}<video autoplay loop muted playsinline controls preload="metadata" poster="{{ base_path }}/images/{{ page.hero.image }}" aria-label="{{ page.hero.alt }}"><source src="{{ base_path }}/images/{{ page.hero.video }}" type="video/mp4"></video>{% else %}<img src="{{ base_path }}/images/{{ page.hero.image }}" alt="{{ page.hero.alt }}">{% endif %}
     <p class="project-caption">{{ page.hero.caption }}</p>
   </div>

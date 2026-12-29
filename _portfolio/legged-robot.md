@@ -10,11 +10,14 @@ field: Legged robots
 when: Spring 2026
 where: 'ME 134: Robotics Studio, Tufts University, with Prof. Markus Nemitz'
 team: Zhenkai Gao
-tech:
+skills:
 - Mechanical design
 - 3D printing
 - Gait design
-- Electronics
+- Bipedal locomotion
+- Hardware integration
+tech:
+- Onshape CAD
 - Python
 hero:
   side: true

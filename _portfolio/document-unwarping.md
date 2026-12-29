@@ -9,12 +9,16 @@ thumb: portfolio/document-unwarping.jpg
 field: Computer vision
 when: Fall 2025
 where: 'CS 132: Computer Vision, Tufts University'
-tech:
+skills:
 - Deep learning
-- U-Net
-- Image warping
+- Dense prediction
+- Synthetic data
+- Transfer learning
+tech:
 - PyTorch
 - OpenCV
+- U-Net
+- ResNet-34
 hero:
   image: document-unwarping/maps.jpg
   alt: Two photos of crumpled pages, each with its true map and the map the network predicted
