@@ -25,4 +25,4 @@ My full CV is available as a PDF: [Download CV (PDF)](/files/Chris_Liang_Resume.
 ## Professional Experience
 
 - **Wealth.com** — Software Engineer (Jan 2025 – Jul 2025)
-- **HealthFlexx** — Applied Scientist Intern (Jun 2023 – Aug 2023)
+- **HealthFlexx** — Research Intern (Jun 2023 – Aug 2023)
