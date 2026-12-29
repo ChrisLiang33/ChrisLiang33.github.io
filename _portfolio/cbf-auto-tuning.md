@@ -1,6 +1,7 @@
 ---
 title: Auto-Tuning Control Barrier Functions with Reinforcement Learning
 card: Auto-Tuning Control Barrier Functions
+status: Ongoing
 excerpt: A learned policy that decides, moment by moment, how cautious a robot's safety filter should be.
 collection: portfolio
 category: Robotics

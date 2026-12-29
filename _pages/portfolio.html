@@ -4,10 +4,10 @@ title: "Portfolio"
 permalink: /portfolio/
 author_profile: true
 earlier:
-- title: Llama 2 on clinical notes
+- title: Fine-tuning Llama 2 on clinical notes
   url: https://github.com/ChrisLiang33/LLM-Medical-Predictions
   when: Fall 2023, Brandeis, team project
-  text: We fine-tuned a language model to flag acute respiratory distress syndrome from medical notes. I rebuilt the training data so the rare positive cases were not drowned out.
+  text: We taught a language model to flag a serious lung condition in medical notes. I rebuilt the training data so the rare cases weren't drowned out.
 - title: Molecule toxicity with graph neural networks
   url: https://github.com/ChrisLiang33/Predict-Toxicity-Of-Molecules
   when: Fall 2023, Brandeis, team project
@@ -26,7 +26,7 @@ earlier:
 
 {% assign items = site.portfolio | sort: "order" %}
 <h2 id="ongoing"><span class="project-emoji" aria-hidden="true">🚧</span>Working on now</h2>
-<div class="pgrid">
+<div class="pgrid pgrid--now">
 {% for post in items %}{% if post.when contains "present" %}{% include project-card.html %}{% endif %}{% endfor %}
 </div>
 

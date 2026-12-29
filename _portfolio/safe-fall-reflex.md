@@ -1,6 +1,7 @@
 ---
 title: Towards a Safe Fall Reflex for Humanoid Control
 card: Safe Fall Reflex for Humanoids
+status: Teaser · more soon
 excerpt: Teaching a humanoid robot to catch itself when it falls.
 collection: portfolio
 category: Robotics

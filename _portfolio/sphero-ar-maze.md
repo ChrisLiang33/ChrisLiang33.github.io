@@ -1,7 +1,7 @@
 ---
 title: Augmented-Reality Maze for Sphero BOLT Navigation with Reachy Mini
 card: AR Maze with Sphero and Reachy Mini
-excerpt: A maze that exists only on video, and a study of how a robot should warn you about walls you can't touch.
+excerpt: How should a robot warn you about a wall you can't touch? A study with 12 people.
 collection: portfolio
 category: Robotics
 order: 5
@@ -11,25 +11,28 @@ when: Fall 2026
 where: 'CS 133: Human Robot Interaction, Tufts University'
 team: Darien Parris and Julia Morville
 tech:
-- Augmented reality
-- Haptic feedback
 - User study
+- Haptic feedback
+- Teleoperation
+- Augmented reality
 - Reachy Mini
 - Sphero BOLT
-- OpenCV
 hero:
-  image: sphero-maze/maze-overlay.jpg
-  alt: 'The view participants saw: a green maze drawn over live video of the floor, with the Sphero inside it'
-  caption: 'What participants saw: the Reachy Mini''s camera view with the maze drawn in green. The Sphero is circled in blue.'
-idea: 'A Reachy Mini robot watches a Sphero ball on the floor and draws a maze over its live video. The walls aren''t real, but the ball stops at them as if they were.
+  side: true
+  image: sphero-maze/driving.jpg
+  alt: Two hands hold a game controller next to a laptop showing a maze, while a small white Reachy Mini robot watches the floor from a stool
+  caption: Driving the maze. The Reachy Mini watches the floor from the stool, and the laptop shows its view with the maze drawn on top.
+idea: 'Rovers, drones and rescue robots are often driven through a camera view. When one hits something, how should it tell you?
 
 
-  **So when you hit a wall you can''t touch, how should the robot tell you?** We tried a vibration, a beep and nothing at all.'
+  We built a small maze game to find out. The walls exist only on screen, so **the warning is all you get: a buzz in your hands, a beep, or nothing.**'
 how:
-- name: Maze
-  note: drawn on the live camera view. The floor itself stays empty.
-- name: Study
-  note: 12 people drove with a vibration, a beep or no warning. Ten picked vibration, though it didn't make them hit fewer walls.
+- name: The study
+  note: 12 people drove three rounds of up to 60 seconds. The first had no warning, then came the buzz and the beep in mixed order.
+- name: What we asked
+  note: short surveys before, after each round and at the end, on enjoyment and which warning they liked best.
+- name: What people felt
+  note: ten of 12 picked the buzz, even though it didn't help them hit fewer walls.
 - name: My part
   note: the game controller and the collision detection.
 links:
