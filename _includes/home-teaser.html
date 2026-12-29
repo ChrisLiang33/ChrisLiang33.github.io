@@ -1,0 +1,6 @@
+{% include base_path %}
+{% comment %} Humanoid teaser on the home page. Words and clip come from _portfolio/safe-fall-reflex.md. {% endcomment %}
+<section class="home-experience home-teaser">
+<h2><span class="project-emoji" aria-hidden="true">🚧</span>Coming soon</h2>
+{% for post in site.portfolio %}{% if post.url contains "safe-fall-reflex" %}<a class="teaser-card" href="{{ base_path }}{{ post.url }}"><span class="teaser-card__clip"><video autoplay loop muted playsinline preload="metadata" poster="{{ base_path }}/images/{{ post.hero.image }}" aria-label="{{ post.hero.alt }}"><source src="{{ base_path }}/images/{{ post.hero.video }}" type="video/mp4"></video><img class="lab-sticker" src="{{ base_path }}/images/logos/{{ post.lab }}.svg" alt="SPARC Lab"></span><span class="teaser-card__text"><strong>{{ post.card }}</strong><span>{{ post.excerpt }}</span><span class="teaser-card__more">Watch the teaser</span></span></a>{% endif %}{% endfor %}
+</section>

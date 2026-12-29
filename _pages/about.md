@@ -29,6 +29,8 @@ sections:
 
 💼&ensp;I'm currently looking for **full-time robotics roles** (graduating in May 2027) in humanoids, whole-body control, and embodied AI — feel free to reach out.
 
-<p class="home-resume"><a class="home-button" href="/files/Chris_Liang_Resume.pdf">Resume (PDF)</a></p>
+<p class="home-resume"><a class="home-button" href="/portfolio/">Check out my projects</a> <a class="home-button home-button--quiet" href="/files/Chris_Liang_Resume.pdf">Resume (PDF)</a></p>
+
+{% include home-teaser.html %}
 
 {% include home-experience.html %}
