@@ -98,13 +98,21 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--global-link-col
 .project-links a { padding: 0.4em 1.1em; border: 1px solid var(--global-link-color); border-radius: 8px; font-size: 0.9em; font-weight: 600; text-decoration: none; }
 .project-links a:hover { background: var(--look-panel); }
 
+/* Pages without the profile sidebar use its space */
+.wide .archive, .wide .page { float: none; width: 100%; margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; }
+.wide .page__inner-wrap { float: none; max-width: 980px; margin: 0 auto; }
+.wide .project-page { max-width: none; }
+.wide--text .archive { max-width: 820px; margin-left: auto; margin-right: auto; }
+
 /* Portfolio page: photo cards */
 .pgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1em; margin: 0 0 2em; }
-.pgrid--now, .pgrid--small { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.pgrid--now { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.pgrid--small { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .archive h2[id] { margin: 0 0 0.8em; padding: 0; border: 0; font-size: 1.25em; }
 .archive .pcard { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--global-border-color); border-radius: 12px; color: var(--global-text-color); text-decoration: none; transition: border-color 0.15s, box-shadow 0.15s; }
 .archive .pcard:hover { border-color: var(--global-link-color); box-shadow: 0 6px 20px rgba(19, 32, 44, 0.12); }
 .pcard__photo { position: relative; display: block; overflow: hidden; aspect-ratio: 3 / 2; background: var(--look-panel); }
+.pgrid--now .pcard__photo { aspect-ratio: 16 / 9; }
 .pcard__photo img, .pcard__photo video { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 56%; }
 .pcard__photo img { transition: transform 0.25s; }
 .pcard:hover .pcard__photo img { transform: scale(1.03); }
@@ -118,11 +126,14 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--global-link-col
 .pcard__title { color: var(--look-heading); font-size: 0.96em; line-height: 1.35; }
 .pcard__when { margin-top: 0.15em; color: var(--global-text-color-light); font-size: 0.8em; }
 .pcard__text { margin: 0.4em 0 0; font-size: 0.84em; line-height: 1.45; }
-.pcard .project-tags { gap: 0.3em; margin-top: auto; padding-top: 0.7em; }
-.pcard .project-tags > span { padding: 0.1em 0.55em; font-size: 0.68rem; }
+.pcard__keys { display: block; margin-top: auto; padding-top: 0.9em; }
+.pcard__tools { display: block; margin-top: 0.8em; padding-top: 0.7em; border-top: 1px solid var(--global-border-color); color: var(--global-text-color-light); font-size: 0.78em; line-height: 1.5; }
+.pcard__tools strong { margin-right: 0.35em; color: var(--look-heading); font-weight: 600; }
+.skill-tags { display: flex; flex-wrap: wrap; gap: 0.35em; }
+.skill-tags > span { padding: 0.18em 0.65em; border-radius: 6px; background: var(--look-panel); color: var(--global-link-color); font-size: 0.74rem; font-weight: 600; line-height: 1.5; white-space: nowrap; }
 .project-tags > span { border-color: var(--global-border-color); }
 @media (prefers-reduced-motion: reduce) { .pcard__photo img { transition: none; } .pcard:hover .pcard__photo img { transform: none; } }
-@media (max-width: 1000px) { .pgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 1000px) { .pgrid, .pgrid--small { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) {
   .pgrid, .pgrid--now, .pgrid--small, .project-top--side { grid-template-columns: minmax(0, 1fr); }
   .project-top--side { gap: 1.4em; }

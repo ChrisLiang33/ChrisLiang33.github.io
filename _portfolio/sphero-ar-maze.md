@@ -20,7 +20,6 @@ tech:
 - Reachy Mini
 - Sphero BOLT
 - OpenCV
-- Python
 hero:
   side: true
   image: sphero-maze/driving.jpg

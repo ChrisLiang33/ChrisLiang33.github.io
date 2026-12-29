@@ -19,7 +19,7 @@ tech:
 - MuJoCo
 - robosuite
 - PyTorch
-- Franka Panda arm
+- Franka arm
 hero:
   side: true
   video: twist-rl/unscrew.mp4

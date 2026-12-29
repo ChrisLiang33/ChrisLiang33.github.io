@@ -2,7 +2,7 @@
 layout: single
 title: "Jumbot-B: A 3D-Printed Bipedal Robot"
 permalink: /jumbot/
-author_profile: true
+author_profile: false
 toc: true
 toc_label: "Contents"
 toc_sticky: true

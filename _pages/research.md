@@ -2,7 +2,8 @@
 layout: archive
 title: "Research Experience"
 permalink: /research/
-author_profile: true
+author_profile: false
+reading: true
 ---
 
 ## SPARC Lab, Tufts University

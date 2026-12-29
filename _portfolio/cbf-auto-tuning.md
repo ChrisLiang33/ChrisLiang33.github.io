@@ -23,6 +23,7 @@ tech:
 - PyTorch
 - Unitree Go2
 hero:
+  side: true
   video: cbf-tuning/weave.mp4
   image: cbf-tuning/poster.jpg
   alt: A simulated four-legged robot walks between pillars to a green goal
