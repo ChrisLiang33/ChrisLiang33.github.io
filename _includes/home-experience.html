@@ -1,0 +1,16 @@
+{% comment %} Education and research cards on the home page. The entries live in the front matter of _pages/about.md. {% endcomment %}
+<section class="home-experience">
+{% for s in page.sections %}
+<h2><span class="project-emoji" aria-hidden="true">{{ s.emoji }}</span>{{ s.title }}</h2>
+{% for e in s.entries %}
+<div class="home-card">
+<div class="home-card__tile home-card__tile--{{ e.color }}" aria-hidden="true">{{ e.tile }}</div>
+<div class="home-card__text">
+<h3>{% if e.url %}<a href="{{ e.url }}">{{ e.name }}</a>{% else %}{{ e.name }}{% endif %}</h3>
+<p>{{ e.line }}</p>
+<p class="home-card__meta"><span><i class="fas fa-fw fa-calendar" aria-hidden="true"></i> {{ e.when }}</span><span><i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> {{ e.place }}</span></p>
+</div>
+</div>
+{% endfor %}
+{% endfor %}
+</section>
