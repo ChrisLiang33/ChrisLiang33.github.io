@@ -7,30 +7,44 @@ order: 2
 thumb: portfolio/cbf-tuning.jpg
 field: Reinforcement learning, safe control
 when: Spring 2026 to present
-where: 'SPARC Lab, Tufts University. The first version was my final project for CS 141: Probabilistic Robotics.'
+where: 'SPARC Lab, Tufts University. Started as my final project for CS 141: Probabilistic Robotics.'
 tech:
 - Reinforcement learning (PPO)
 - Control barrier functions
 - Rapid motor adaptation
 - Domain randomization
 - CNN encoder
+hero:
+  video: cbf-tuning/weave.mp4
+  image: cbf-tuning/poster.jpg
+  alt: A simulated four-legged robot walks between pillars to a green goal
+  caption: 'Simulation: a Unitree Go2 finds its way between the pillars to the green goal.'
+idea: >-
+  A safety filter steps in when a robot is about to crash. Set it too careful and the robot freezes. Set it too loose and it gets too close.
+
+
+  A person usually picks one setting by hand. Here, **a policy keeps adjusting it while the robot moves.**
+techniques:
+- name: Robust control barrier function
+  note: The safety filter. It changes any command that would lead to a crash.
+- name: Reinforcement learning (PPO)
+  note: Learns which filter settings work best in each moment.
+- name: CNN encoder
+  note: Turns a small map of nearby obstacles into something the policy can use.
+- name: Rapid motor adaptation
+  note: Lets the policy adjust to friction and pushes on the fly.
+- name: Domain randomization
+  note: Random friction, pushes and weight shifts, so it doesn't rely on one perfect world.
+highlights:
+- big: "4,096"
+  note: simulated robots training at once
+- big: "Every step"
+  note: the filter gets new settings
+- big: "Never drives"
+  note: the policy only sets how careful the filter is
+tools:
 - Isaac Lab
 - Unitree Go2
 ---
 
-<video class="project-video" autoplay loop muted playsinline controls preload="metadata" poster="/images/cbf-tuning/poster.jpg" aria-label="A simulated four-legged robot walks between pillars to a green goal">
-  <source src="/images/cbf-tuning/weave.mp4" type="video/mp4">
-</video>
-*Simulation: a Unitree Go2 finds its way between the pillars to the green goal.*
-
-A safety filter sits between a robot and its planner and changes any command that would cause a crash. Its settings decide how cautious it is. Set them for the worst case and the robot crawls or freezes. Set them loose and it gets too close. Usually a person tunes them by hand, once, for one place.
-
-Here a policy trained with reinforcement learning tunes them while the robot moves.
-
-- **What it sees:** a small map of the obstacles, plus the robot's own motion, friction and pushes
-- **What it decides:** the settings of a robust control barrier function, at every step
-- **How it trains:** PPO across 4,096 simulated robots at once, with random friction, pushes and weight shifts
-
-The policy never drives the robot. It only sets how careful the filter is.
-
-**Ongoing, more soon.**
+**More soon.**

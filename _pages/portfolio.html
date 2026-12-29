@@ -13,7 +13,7 @@ author_profile: true
   {% assign items = group.items | sort: "order" %}
   {% for post in items %}
     <div class="project-row">
-      {% if post.thumb %}<a class="project-thumb" href="{{ base_path }}{{ post.url }}" tabindex="-1" aria-hidden="true"><img src="{{ base_path }}/images/{{ post.thumb }}" alt="" width="480" height="360" loading="lazy"></a>{% endif %}
+      {% if post.thumb %}<a class="project-thumb" href="{{ base_path }}{{ post.url }}" tabindex="-1" aria-hidden="true"><img src="{{ base_path }}/images/{{ post.thumb }}" alt="" width="480" height="360"></a>{% endif %}
       <div class="project-text">
         <h3 class="project-title"><a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a></h3>
         <p class="project-meta">{{ post.field }} · {{ post.when }}{% if post.when contains "present" %}<span class="project-ongoing">Ongoing</span>{% endif %}</p>

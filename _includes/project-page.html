@@ -1,0 +1,53 @@
+{% comment %} One layout for every project page. The text comes from the project's front matter. {% endcomment %}
+<div class="project-page">
+  <p class="project-lead">{{ page.excerpt | strip_html | strip }}</p>
+  <p class="project-byline"><span>{{ page.when }}{% if page.when contains "present" %}<span class="project-ongoing">Ongoing</span>{% endif %}</span>{% if page.where %}<span>{{ page.where }}</span>{% endif %}{% if page.team %}<span>With {{ page.team }}</span>{% endif %}</p>
+
+  <div class="project-top{% if page.hero.side %} project-top--side{% endif %}">
+    <div class="project-hero">
+      {% if page.hero.video %}<video autoplay loop muted playsinline controls preload="metadata" poster="{{ base_path }}/images/{{ page.hero.image }}" aria-label="{{ page.hero.alt }}"><source src="{{ base_path }}/images/{{ page.hero.video }}" type="video/mp4"></video>{% else %}<img src="{{ base_path }}/images/{{ page.hero.image }}" alt="{{ page.hero.alt }}">{% endif %}
+      {% if page.hero.caption %}<p class="project-caption">{{ page.hero.caption }}</p>{% endif %}
+    </div>
+    <div class="project-idea">
+      <h2><span class="project-emoji" aria-hidden="true">💡</span>The big idea</h2>
+      {{ page.idea | markdownify }}
+    </div>
+  </div>
+
+  {% if page.steps %}
+  <h2><span class="project-emoji" aria-hidden="true">🔍</span>{{ page.steps_title }}</h2>
+  <ol class="project-steps">
+    {% for s in page.steps %}<li><img src="{{ base_path }}/images/{{ s.image }}" alt="{{ s.alt }}"><span>{{ s.text }}</span></li>{% endfor %}
+  </ol>
+  {% endif %}
+
+  {% if page.techniques %}
+  <h2><span class="project-emoji" aria-hidden="true">🛠️</span>Techniques</h2>
+  <ul class="project-techniques">
+    {% for t in page.techniques %}<li><strong>{{ t.name }}</strong><span>{{ t.note }}</span></li>{% endfor %}
+  </ul>
+  {% endif %}
+
+  {% if page.highlights %}
+  <h2><span class="project-emoji" aria-hidden="true">✨</span>Highlights</h2>
+  <ul class="project-highlights">
+    {% for h in page.highlights %}<li><strong>{{ h.big }}</strong><span>{{ h.note }}</span></li>{% endfor %}
+  </ul>
+  {% endif %}
+
+  {% if page.tools %}
+  <h2><span class="project-emoji" aria-hidden="true">🧰</span>Built with</h2>
+  <p class="project-tags">{% for t in page.tools %}<span>{{ t }}</span>{% endfor %}</p>
+  {% endif %}
+
+  {% assign extra = content | strip %}
+  {% if extra != "" %}
+  <div class="project-more">
+    {{ extra }}
+  </div>
+  {% endif %}
+
+  {% if page.links %}
+  <p class="project-links">{% for l in page.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
+  {% endif %}
+</div>
