@@ -16,7 +16,7 @@ author_profile: true
       {% if post.thumb %}<a class="project-thumb" href="{{ base_path }}{{ post.url }}" tabindex="-1" aria-hidden="true"><img src="{{ base_path }}/images/{{ post.thumb }}" alt="" width="480" height="360" loading="lazy"></a>{% endif %}
       <div class="project-text">
         <h3 class="project-title"><a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a></h3>
-        <p class="project-meta">{{ post.field }} · {{ post.when }}</p>
+        <p class="project-meta">{{ post.field }} · {{ post.when }}{% if post.when contains "present" %}<span class="project-ongoing">Ongoing</span>{% endif %}</p>
         <p class="project-excerpt">{{ post.excerpt | strip_html | strip }}</p>
         <p class="project-tags">{% for t in post.tech limit: 5 %}<span>{{ t }}</span>{% endfor %}</p>
       </div>

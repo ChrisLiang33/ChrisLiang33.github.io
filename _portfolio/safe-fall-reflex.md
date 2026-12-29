@@ -1,6 +1,6 @@
 ---
 title: Towards a Safe Fall Reflex for Humanoid Control
-excerpt: Teaching a humanoid robot to catch itself when it falls. Ongoing work, more soon.
+excerpt: Teaching a humanoid robot to catch itself when it falls. More soon.
 collection: portfolio
 category: Robotics
 order: 1

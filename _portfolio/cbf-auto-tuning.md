@@ -1,6 +1,6 @@
 ---
 title: Auto-Tuning Control Barrier Functions with Reinforcement Learning
-excerpt: A learned policy that decides, moment by moment, how cautious a robot's safety filter should be. Ongoing work.
+excerpt: A learned policy that decides, moment by moment, how cautious a robot's safety filter should be.
 collection: portfolio
 category: Robotics
 order: 2

@@ -1,0 +1,60 @@
+/* Site-wide look: colors, type and spacing. Loaded last, so it wins over the theme. */
+:root {
+  --global-bg-color: #ffffff;
+  --global-footer-bg-color: #f4f7f9;
+  --global-border-color: #e1e7ec;
+  --global-text-color: #2d3843;
+  --global-text-color-light: #5c6975;
+  --global-link-color: #1b5e9c;
+  --global-link-color-hover: #103f6c;
+  --global-link-color-visited: #1b5e9c;
+  --global-masthead-link-color: #2d3843;
+  --global-masthead-link-color-hover: #1b5e9c;
+  --look-heading: #13202c;
+  --look-on-accent: #ffffff;
+  --look-panel: #eaf2f9;
+}
+html[data-theme="dark"] {
+  --global-base-color: #151b21;
+  --global-bg-color: #151b21;
+  --global-footer-bg-color: #11161b;
+  --global-border-color: #2d3741;
+  --global-text-color: #d9e0e6;
+  --global-text-color-light: #a3afba;
+  --global-link-color: #82bdf0;
+  --global-link-color-hover: #b4d8f7;
+  --global-link-color-visited: #82bdf0;
+  --global-masthead-link-color: #d9e0e6;
+  --global-masthead-link-color-hover: #82bdf0;
+  --look-heading: #f3f6f8;
+  --look-on-accent: #10202f;
+  --look-panel: #1e2a36;
+}
+
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.65; }
+h1, h2, h3, h4, h5, h6,
+.masthead__inner-wrap, .page__footer,
+.sidebar h3, .sidebar p, .sidebar li, .sidebar .author__name { font-family: inherit; }
+h1, h2, h3, h4, .sidebar .author__name { color: var(--look-heading); letter-spacing: -0.012em; }
+.page__title { margin-bottom: 0.7em; font-size: 2em; line-height: 1.15; letter-spacing: -0.022em; }
+.page__content p > a, .page__content li > a { text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--global-link-color); outline-offset: 3px; }
+
+/* Sidebar */
+.author__avatar img { padding: 0; border: 0; }
+.sidebar .author__bio { color: var(--global-text-color-light); }
+.sidebar .author__urls i { color: var(--global-text-color-light); }
+
+/* Pictures and clips share one corner radius */
+.project-thumb img, .project-video, .figure-small, .page__content > p > img { border-radius: 8px; }
+.project-thumb img { box-shadow: 0 0 0 1px var(--global-border-color); }
+
+/* Home page */
+.page__content p strong { color: var(--look-heading); }
+.page__content .home-resume { margin-top: 1.9em; }
+.page__content .home-button { display: inline-block; padding: 0.4em 1.2em; border-radius: 8px; background: var(--global-link-color); color: var(--look-on-accent); font-size: 0.95em; font-weight: 600; text-decoration: none; }
+.page__content .home-button:hover { background: var(--global-link-color-hover); color: var(--look-on-accent); }
+
+/* Badge for projects still in progress */
+.project-ongoing { display: inline-block; margin-left: 0.5em; padding: 0.1em 0.65em; border-radius: 999px; background: var(--look-panel); color: var(--global-link-color); font-size: 0.92em; font-weight: 600; }
+.project-meta { opacity: 1; color: var(--global-text-color-light); }
