@@ -16,8 +16,8 @@ skills:
 - Medical imaging
 - Unsupervised learning
 tech:
-- PyTorch
 - U-Net
+- DDPM
 hero:
   image: brain/example.jpg
   alt: A CT scan with a bleed, the model's rebuilt version, the largest errors, and the errors drawn on the scan

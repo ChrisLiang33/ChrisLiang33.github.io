@@ -17,7 +17,6 @@ skills:
 - Generative modeling
 - Teleoperation data
 tech:
-- PyTorch
 - NumPy
 - SO-101 robot arm
 hero:

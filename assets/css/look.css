@@ -117,6 +117,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--global-link-col
 .pcard__photo img { transition: transform 0.25s; }
 .pcard:hover .pcard__photo img { transform: scale(1.03); }
 .pcard__area { position: absolute; top: 0.8em; left: 0.8em; padding: 0.2em 0.8em; border-radius: 999px; background: rgba(13, 24, 36, 0.82); color: #ffffff; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.28); font-size: 0.74em; font-weight: 600; }
+.pcard__date { position: absolute; bottom: 0.8em; left: 0.8em; padding: 0.2em 0.8em; border-radius: 999px; background: #ffffff; color: #13202c; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25); font-size: 0.74em; font-weight: 600; }
 .pcard__status { position: absolute; top: 0.8em; right: 0.8em; padding: 0.2em 0.8em; border-radius: 999px; background: #ffffff; color: #1b5e9c; font-size: 0.74em; font-weight: 700; }
 .lab-sticker { box-sizing: border-box; width: 8.4em; height: auto; padding: 0.5em 0.75em 0.4em; border-radius: 8px; background: #ffffff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28); transform: rotate(-4deg); }
 .pcard__photo .lab-sticker { position: absolute; right: 0.8em; bottom: 0.9em; width: 8.4em; height: auto; object-fit: contain; }

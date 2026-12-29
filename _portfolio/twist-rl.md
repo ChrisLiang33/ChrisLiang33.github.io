@@ -13,12 +13,10 @@ team: Xintong Yu and Tomas Maranga
 skills:
 - Reinforcement learning
 - Contact-rich manipulation
-- Reward design
-- Force-based learning
+- Force-space planning
 tech:
 - MuJoCo
 - robosuite
-- PyTorch
 - Franka arm
 hero:
   side: true

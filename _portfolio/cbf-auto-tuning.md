@@ -8,19 +8,15 @@ collection: portfolio
 category: Robotics
 order: 2
 thumb: portfolio/cbf-tuning.jpg
-field: Safe control
+field: Safety-critical control
 when: Spring 2026 to present
 where: 'SPARC Lab, Tufts University. Started as my final project for CS 141: Probabilistic Robotics.'
 skills:
 - Control barrier functions
 - Reinforcement learning
 - Domain randomization
-- Obstacle avoidance
-- Teacher-student distillation
-- Rapid motor adaptation
 tech:
 - Isaac Lab
-- PyTorch
 - Unitree Go2
 hero:
   side: true

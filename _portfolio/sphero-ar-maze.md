@@ -11,10 +11,7 @@ when: Fall 2026
 where: 'CS 133: Human Robot Interaction, Tufts University'
 team: Darien Parris and Julia Morville
 skills:
-- User study
 - Haptic feedback
-- Teleoperation
-- Experiment design
 - Augmented reality
 tech:
 - Reachy Mini
@@ -41,6 +38,8 @@ how:
 links:
 - label: Read the paper (PDF)
   url: /files/sphero-ar-maze-hri.pdf
+- label: See the slides (PDF)
+  url: /files/sphero-ar-maze-slides.pdf
 - label: Code on GitHub
   url: https://github.com/dp0920/HRI-Study
 ---

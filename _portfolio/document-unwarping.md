@@ -11,8 +11,6 @@ when: Fall 2025
 where: 'CS 132: Computer Vision, Tufts University'
 skills:
 - Deep learning
-- Dense prediction
-- Synthetic data
 - Transfer learning
 tech:
 - PyTorch
