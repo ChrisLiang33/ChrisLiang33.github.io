@@ -13,38 +13,12 @@ sections:
     line: M.S. in Computer Science
     when: 2025 – 2027 (expected)
     place: Medford, MA
-    tile: Tufts
-    color: tufts
+    logo: logos/tufts.png
   - name: Brandeis University
     line: B.S. in Computer Science · Magna Cum Laude
     when: Graduated May 2024
     place: Waltham, MA
-    tile: Brandeis
-    color: brandeis
-- emoji: 🔬
-  title: Research Experience
-  entries:
-  - name: SPARC Lab, Tufts University
-    url: https://www.rkcosner.com/
-    line: 'Safe + Performant Autonomous Robotics and Control · Advisor: Ryan Cosner'
-    when: Jan. 2026 – Present
-    place: Medford, MA
-    tile: SPARC
-    color: sparc
-  - name: Nemitz Robotics Group, Tufts University
-    url: https://sites.tufts.edu/nemitz/
-    line: '3D-printed and soft robots · Advisor: Markus Nemitz'
-    when: Summer 2026
-    place: Medford, MA
-    tile: Nemitz
-    color: nemitz
-  - name: MULIP Lab, Tufts University
-    url: https://www.eecs.tufts.edu/~jsinapov/
-    line: 'Multi-Modal Learning, Interaction, and Perception · Advisor: Jivko Sinapov'
-    when: Aug. 2025 – Jan. 2026
-    place: Medford, MA
-    tile: MULIP
-    color: mulip
+    logo: logos/brandeis.png
 ---
 
 👋&ensp;I'm **Chris**, an M.S. CS student at Tufts working in the [SPARC Lab](https://www.rkcosner.com/) with Prof. Ryan Cosner. I work at the intersection of **machine learning, control, and robotics**, and I'm interested in **humanoid safety and performance**.

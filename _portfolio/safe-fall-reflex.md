@@ -1,11 +1,12 @@
 ---
 title: Towards a Safe Fall Reflex for Humanoid Control
+card: Safe Fall Reflex for Humanoids
 excerpt: Teaching a humanoid robot to catch itself when it falls.
 collection: portfolio
 category: Robotics
 order: 1
 thumb: portfolio/fall-reflex.jpg
-field: Humanoids, reinforcement learning
+field: Humanoids
 when: Fall 2026 to present
 where: SPARC Lab, Tufts University
 tech:
@@ -20,18 +21,11 @@ hero:
   image: fall-reflex/dive-poster.jpg
   alt: A humanoid robot falls forward and catches itself on one padded hand
   caption: The operator dives, and the robot catches itself on a padded hand. Real robot, overhead safety line attached.
-idea: >-
-  People who trip put a hand out without thinking about it.
+idea: 'People who trip put a hand out without thinking about it.
 
 
   **We are giving a humanoid robot the same reflex.**
 
 
-  More soon.
-tools:
-- Reinforcement learning
-- Whole-body control
-- Sim-to-real
-- Unitree G1
-- MuJoCo
+  More soon.'
 ---

@@ -3,36 +3,40 @@ layout: archive
 title: "Portfolio"
 permalink: /portfolio/
 author_profile: true
+earlier:
+- title: Llama 2 on clinical notes
+  url: https://github.com/ChrisLiang33/LLM-Medical-Predictions
+  when: Fall 2023, Brandeis, team project
+  text: We fine-tuned a language model to flag acute respiratory distress syndrome from medical notes. I rebuilt the training data so the rare positive cases were not drowned out.
+- title: Molecule toxicity with graph neural networks
+  url: https://github.com/ChrisLiang33/Predict-Toxicity-Of-Molecules
+  when: Fall 2023, Brandeis, team project
+  text: We compared GCN, graph attention and graph transformer models in PyTorch Geometric.
+- title: Toxic comment detection
+  url: https://github.com/ChrisLiang33/Toxic-Comment-Classification
+  when: Fall 2023, Brandeis, team project
+  text: We compared four classical models on word embeddings.
+- title: Buffr
+  url: https://github.com/ChrisLiang33/Buffr
+  when: "2024"
+  text: Front end for a mobile payments app, in React.
 ---
 
 {% include base_path %}
 
-{% assign grouped = site.portfolio | group_by: "category" | sort: "name" | reverse %}
-{% for group in grouped %}
-  <h2 id="{{ group.name | slugify }}">{{ group.name }}</h2>
-  {% assign items = group.items | sort: "order" %}
-  {% for post in items %}
-    <div class="project-row">
-      {% if post.thumb %}<a class="project-thumb" href="{{ base_path }}{{ post.url }}" tabindex="-1" aria-hidden="true"><img src="{{ base_path }}/images/{{ post.thumb }}" alt="" width="480" height="360"></a>{% endif %}
-      <div class="project-text">
-        <h3 class="project-title"><a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a></h3>
-        <p class="project-meta">{{ post.field }} · {{ post.when }}{% if post.when contains "present" %}<span class="project-ongoing">Ongoing</span>{% endif %}</p>
-        <p class="project-excerpt">{{ post.excerpt | strip_html | strip }}</p>
-        <p class="project-tags">{% for t in post.tech limit: 5 %}<span>{{ t }}</span>{% endfor %}</p>
-      </div>
-    </div>
-  {% endfor %}
-{% endfor %}
+{% assign items = site.portfolio | sort: "order" %}
+<h2 id="ongoing"><span class="project-emoji" aria-hidden="true">🚧</span>Working on now</h2>
+<div class="pgrid">
+{% for post in items %}{% if post.when contains "present" %}{% include project-card.html %}{% endif %}{% endfor %}
+</div>
 
-<!-- earlier work -->
-<h2 id="earlier">Earlier work</h2>
-<ul class="earlier-work">
-  <li><a href="https://github.com/ChrisLiang33/LLM-Medical-Predictions">Llama 2 on clinical notes</a> <span class="project-meta">Fall 2023, Brandeis, team project</span><br>
-    We fine-tuned a language model to flag acute respiratory distress syndrome from medical notes. I rebuilt the training data so the rare positive cases were not drowned out.</li>
-  <li><a href="https://github.com/ChrisLiang33/Predict-Toxicity-Of-Molecules">Molecule toxicity with graph neural networks</a> <span class="project-meta">Fall 2023, Brandeis, team project</span><br>
-    We compared GCN, graph attention and graph transformer models in PyTorch Geometric. Best validation ROC-AUC was 0.77.</li>
-  <li><a href="https://github.com/ChrisLiang33/Toxic-Comment-Classification">Toxic comment detection</a> <span class="project-meta">Fall 2023, Brandeis, team project</span><br>
-    We compared four classical models on word embeddings. Simple logistic regression matched the best of them, at 0.94 F1.</li>
-  <li><a href="https://github.com/ChrisLiang33/Buffr">Buffr</a> <span class="project-meta">2024</span><br>
-    Front end for a mobile payments app, in React.</li>
-</ul>
+<h2 id="projects"><span class="project-emoji" aria-hidden="true">🤖</span>Projects</h2>
+<div class="pgrid">
+{% for post in items %}{% unless post.when contains "present" %}{% include project-card.html %}{% endunless %}{% endfor %}
+</div>
+
+<h2 id="earlier"><span class="project-emoji" aria-hidden="true">🗂️</span>Earlier work</h2>
+<div class="pgrid pgrid--small">
+{% for e in page.earlier %}<a class="pcard pcard--plain" href="{{ e.url }}"><span class="pcard__body"><strong class="pcard__title">{{ e.title }}</strong><span class="pcard__when">{{ e.when }}</span><span class="pcard__text">{{ e.text }}</span></span></a>
+{% endfor %}
+</div>
